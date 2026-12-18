@@ -85,6 +85,10 @@ python evaluation/aggregate_retrieval.py outputs/predictions \
 
 [Adapter documentation](docs/ADAPTERS.md) covers the paper baselines and ViGiL3D Mask3D / GT-box protocols. Install each baseline's software and checkpoints from its upstream release.
 
+## Acknowledgements
+
+This research was supported by the Suzhou Higher Education Teaching Reform Research Project (Grant No. 2024SZGJ07).
+
 ## License
 
 INHerit-SG code is MIT licensed. HM3D-derived poses, queries, and scene annotations are for academic, non-commercial use under the [Matterport agreement](https://matterport.com/legal/matterport-end-user-license-agreement-academic-use-model-data). Third-party notices are listed in [THIRD_PARTY.md](THIRD_PARTY.md).
